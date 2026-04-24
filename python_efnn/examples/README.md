@@ -13,6 +13,14 @@ python python_efnn/examples/train_with_csv.py \
   --csv python_efnn/examples/sample_binary_dataset.csv \
   --offline-ratio 0.3 \
   --stream-ratio 0.4
+
+# 推荐：先打乱再切分（更稳定）
+python python_efnn/examples/train_with_csv.py \
+  --csv python_efnn/examples/sample_binary_dataset.csv \
+  --offline-ratio 0.5 \
+  --stream-ratio 0.25 \
+  --shuffle \
+  --seed 42
 ```
 
 > 说明：运行该脚本需要安装 `numpy` 和 `pandas`。
